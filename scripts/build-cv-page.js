@@ -164,20 +164,17 @@ function renderPage(currentPage, cv) {
     currentPage.slice(layoutStart),
   ].join("");
 
-  const generatedContent = [
-    '<div class="doc-content">',
-    GENERATED_START,
-    renderCvSections(cv.sections),
-    GENERATED_END,
-    "</div></div></section></div>",
-  ].join("\n");
-
-  const contentBlockPattern = /<div class="doc-content">[\s\S]*?\r?\n<\/div><\/div><\/section><\/div>/;
-  if (!contentBlockPattern.test(withDownload)) {
-    throw new Error("Could not find the CV doc-content block in pages/cv/index.html.");
+  const contentStart = withDownload.indexOf(GENERATED_START);
+  const contentEnd = withDownload.indexOf(GENERATED_END, contentStart);
+  if (contentStart === -1 || contentEnd === -1) {
+    throw new Error("Could not find the generated CV content markers in pages/cv/index.html.");
   }
 
-  return withDownload.replace(contentBlockPattern, generatedContent);
+  return [
+    withDownload.slice(0, contentStart + GENERATED_START.length),
+    renderCvSections(cv.sections),
+    withDownload.slice(contentEnd),
+  ].join("\n");
 }
 
 function escapeAttribute(value) {
