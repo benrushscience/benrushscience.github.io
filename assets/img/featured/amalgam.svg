@@ -1,0 +1,83 @@
+<!-- Amalgam Improv in Madison -->
+<ns0:svg xmlns:ns0="http://www.w3.org/2000/svg" viewBox="0 0 320 180" role="img" aria-labelledby="title desc">
+  <ns0:title id="title">Amalgam Improv in Madison</ns0:title>
+  <ns0:desc id="desc">Three improvisers share a stage framed by pink curtains, a live audience and the Wisconsin State Capitol.</ns0:desc>
+  <ns0:defs>
+    <ns0:pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse">
+      <ns0:path d="M0 16V0H16" fill="none" stroke="#c85b2e" stroke-opacity=".13" />
+    </ns0:pattern>
+    <ns0:linearGradient id="wash" x2="1" y2="1">
+      <ns0:stop stop-color="#ffe78d" stop-opacity=".52" />
+      <ns0:stop offset=".55" stop-color="#fffdf8" />
+      <ns0:stop offset="1" stop-color="#ff4fa3" stop-opacity=".17" />
+    </ns0:linearGradient>
+  </ns0:defs>
+  <ns0:rect width="320" height="180" fill="url(#wash)" />
+  <ns0:rect width="320" height="180" fill="url(#grid)" />
+  <ns0:g stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <ns0:path d="M15 140L104 12H126L158 142M159 142L202 12H224L305 140" fill="#ffe78d" stroke="none" stroke-width="1.8" />
+    <ns0:g transform="" opacity="0.57">
+      <ns0:path d="M22 122V87H63V67H91V88H119V71H201V83H221V61H247V76H288V122Z" fill="#fffdf8" stroke="#c85b2e" stroke-width="1.8" />
+      <ns0:path d="M129 72V62H135Q135 40 156 34V27H164V34Q185 40 185 62H191V72ZM122 80L160 65 198 80Z" fill="#fffdf8" stroke="#c85b2e" stroke-width="1.8" />
+      <ns0:path d="M160 18V27M145 61Q145 42 160 34Q175 42 175 61M130 62H190M130 85V115M141 85V115M179 85V115M190 85V115" fill="none" stroke="#c85b2e" stroke-width="2.5" />
+    </ns0:g>
+    <ns0:path d="M0 0H100Q94 45 39 80L64 145H0ZM320 0H220Q226 45 281 80L256 145H320Z" fill="#ff4fa3" stroke="#111111" stroke-width="1.8" />
+    <ns0:path d="M25 0Q25 42 13 66M58 0Q47 50 27 66M295 0Q295 42 307 66M262 0Q273 50 293 66M19 86L31 143M301 86L289 143" fill="none" stroke="#c85b2e" stroke-width="4" />
+    <ns0:path d="M0 77H38M282 77H320" fill="none" stroke="#111111" stroke-width="7" />
+    <ns0:path d="M0 77H38M282 77H320" fill="none" stroke="#ffe78d" stroke-width="3" />
+    <ns0:rect x="-4" y="141" width="328" height="45" rx="0" fill="#c85b2e" stroke="#111111" />
+    <ns0:rect x="-4" y="141" width="328" height="10" rx="0" fill="#ffe78d" stroke="#111111" />
+    <ns0:g transform="translate(100 141) scale(1.42)" opacity="1">
+      <ns0:path d="M-11 0L-4 -22H5L17 0M-17 0h6m28 0h6" fill="none" stroke="#111111" stroke-width="4" />
+      <ns0:path d="M-7 -23L-10 -41Q-2 -47 7 -42L11 -23Z" fill="#ff4fa3" stroke="#111111" stroke-width="1.8" />
+      <ns0:circle cx="0" cy="-53" r="8" fill="#fffdf8" stroke="#111111" />
+      <ns0:path d="M-8 -52Q-10 -65 6 -60L9 -56L-2 -57Z" fill="#111111" stroke="#111111" stroke-width="1.8" />
+      <ns0:circle cx="4" cy="-52" r="1" fill="#111111" stroke="none" />
+      <ns0:path d="M-8 -39L-22 -30 -31 -42M6 -40L18 -29 32 -40" fill="none" stroke="#111111" stroke-width="3" />
+    </ns0:g>
+    <ns0:g transform="translate(220 141) scale(-1.42 1.42)" opacity="1">
+      <ns0:path d="M-11 0L-4 -22H5L17 0M-17 0h6m28 0h6" fill="none" stroke="#111111" stroke-width="4" />
+      <ns0:path d="M-7 -23L-10 -41Q-2 -47 7 -42L11 -23Z" fill="#ffe78d" stroke="#111111" stroke-width="1.8" />
+      <ns0:circle cx="0" cy="-53" r="8" fill="#fffdf8" stroke="#111111" />
+      <ns0:path d="M-8 -52Q-10 -65 6 -60L9 -56L-2 -57Z" fill="#111111" stroke="#111111" stroke-width="1.8" />
+      <ns0:circle cx="4" cy="-52" r="1" fill="#111111" stroke="none" />
+      <ns0:path d="M-8 -39L-22 -30 -31 -42M6 -40L18 -29 32 -40" fill="none" stroke="#111111" stroke-width="3" />
+    </ns0:g>
+    <ns0:g transform="translate(160 141) scale(0.93)" opacity="1">
+      <ns0:path d="M-11 0L-4 -22H5L17 0M-17 0h6m28 0h6" fill="none" stroke="#111111" stroke-width="4" />
+      <ns0:path d="M-7 -23L-10 -41Q-2 -47 7 -42L11 -23Z" fill="#fffdf8" stroke="#111111" stroke-width="1.8" />
+      <ns0:circle cx="0" cy="-53" r="8" fill="#fffdf8" stroke="#111111" />
+      <ns0:path d="M-8 -52Q-10 -65 6 -60L9 -56L-2 -57Z" fill="#111111" stroke="#111111" stroke-width="1.8" />
+      <ns0:circle cx="4" cy="-52" r="1" fill="#111111" stroke="none" />
+      <ns0:path d="M-8 -39L-22 -30 -31 -42M6 -40L18 -29 32 -40" fill="none" stroke="#111111" stroke-width="3" />
+    </ns0:g>
+    <ns0:g transform="translate(115 28) scale(1.3)" opacity="1">
+      <ns0:path d="M0 -8Q1 -1 7 0Q1 1 0 8Q-1 1 -7 0Q-1 -1 0 -8Z" fill="#ffe78d" stroke="#111111" stroke-width="1.3" />
+    </ns0:g>
+    <ns0:g transform="translate(205 28) scale(1.3)" opacity="1">
+      <ns0:path d="M0 -8Q1 -1 7 0Q1 1 0 8Q-1 1 -7 0Q-1 -1 0 -8Z" fill="#ffe78d" stroke="#111111" stroke-width="1.3" />
+    </ns0:g>
+    <ns0:circle cx="0" cy="172" r="12" fill="#111111" stroke="#111111" />
+    <ns0:circle cx="0" cy="180" r="10" fill="#111111" stroke="#111111" />
+    <ns0:circle cx="32" cy="168" r="12" fill="#111111" stroke="#111111" />
+    <ns0:circle cx="32" cy="176" r="10" fill="#111111" stroke="#111111" />
+    <ns0:circle cx="64" cy="164" r="12" fill="#111111" stroke="#111111" />
+    <ns0:circle cx="64" cy="172" r="10" fill="#111111" stroke="#111111" />
+    <ns0:circle cx="96" cy="172" r="12" fill="#111111" stroke="#111111" />
+    <ns0:circle cx="96" cy="180" r="10" fill="#111111" stroke="#111111" />
+    <ns0:circle cx="128" cy="168" r="12" fill="#111111" stroke="#111111" />
+    <ns0:circle cx="128" cy="176" r="10" fill="#111111" stroke="#111111" />
+    <ns0:circle cx="160" cy="164" r="12" fill="#111111" stroke="#111111" />
+    <ns0:circle cx="160" cy="172" r="10" fill="#111111" stroke="#111111" />
+    <ns0:circle cx="192" cy="172" r="12" fill="#111111" stroke="#111111" />
+    <ns0:circle cx="192" cy="180" r="10" fill="#111111" stroke="#111111" />
+    <ns0:circle cx="224" cy="168" r="12" fill="#111111" stroke="#111111" />
+    <ns0:circle cx="224" cy="176" r="10" fill="#111111" stroke="#111111" />
+    <ns0:circle cx="256" cy="164" r="12" fill="#111111" stroke="#111111" />
+    <ns0:circle cx="256" cy="172" r="10" fill="#111111" stroke="#111111" />
+    <ns0:circle cx="288" cy="172" r="12" fill="#111111" stroke="#111111" />
+    <ns0:circle cx="288" cy="180" r="10" fill="#111111" stroke="#111111" />
+    <ns0:circle cx="320" cy="168" r="12" fill="#111111" stroke="#111111" />
+    <ns0:circle cx="320" cy="176" r="10" fill="#111111" stroke="#111111" />
+  </ns0:g>
+</ns0:svg>

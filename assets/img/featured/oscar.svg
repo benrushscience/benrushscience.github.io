@@ -1,0 +1,52 @@
+<!-- OSCAR imaging research -->
+<ns0:svg xmlns:ns0="http://www.w3.org/2000/svg" viewBox="0 0 320 180" role="img" aria-labelledby="title desc">
+  <ns0:title id="title">OSCAR imaging research</ns0:title>
+  <ns0:desc id="desc">A segmented abdominal CT connects to three study sites and an illustrative survival plot.</ns0:desc>
+  <ns0:defs>
+    <ns0:pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse">
+      <ns0:path d="M0 16V0H16" fill="none" stroke="#c85b2e" stroke-opacity=".13" />
+    </ns0:pattern>
+    <ns0:linearGradient id="wash" x2="1" y2="1">
+      <ns0:stop stop-color="#ffe78d" stop-opacity=".52" />
+      <ns0:stop offset=".55" stop-color="#fffdf8" />
+      <ns0:stop offset="1" stop-color="#ff4fa3" stop-opacity=".17" />
+    </ns0:linearGradient>
+  </ns0:defs>
+  <ns0:rect width="320" height="180" fill="url(#wash)" />
+  <ns0:rect width="320" height="180" fill="url(#grid)" />
+  <ns0:g stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <ns0:rect x="17" y="24" width="191" height="132" rx="13" fill="#111111" stroke="#111111" />
+    <ns0:g transform="translate(112 90) scale(1.59)" opacity="1">
+      <ns0:path d="M-51 0C-51 -45 51 -45 51 0Q51 33 0 33T-51 0Z" fill="#ffe78d" stroke="#111111" stroke-width="1.8" />
+      <ns0:path d="M-43 0C-43 -35 43 -35 43 0Q43 25 0 25T-43 0Z" fill="#ff4fa3" stroke="#111111" stroke-width="1.8" />
+      <ns0:path d="M-37 -2C-36 -29 36 -29 37 -2Q37 12 20 12L0 6 -20 12Q-37 12 -37 -2Z" fill="#fffdf8" stroke="#111111" stroke-width="1.8" />
+      <ns0:path d="M-32 -5Q-22 -22 3 -15L-6 -4Q-19 7 -32 -5Z" fill="#c85b2e" stroke="#c85b2e" stroke-width="1.8" />
+      <ns0:path d="M9 -13q15 -4 20 7Q26 1 16 -4L7 -2Z" fill="#ffe78d" stroke="#c85b2e" stroke-width="1.3" />
+      <ns0:g transform="scale(1 1)" opacity="1">
+        <ns0:path d="M12 12Q19 -1 26 7Q32 16 16 20Z" fill="#ff4fa3" stroke="#111111" stroke-width="1.8" />
+        <ns0:path d="M11 19l6 -6m4 3 3 -4" fill="none" stroke="#c85b2e" stroke-width="1.3" />
+      </ns0:g>
+      <ns0:g transform="scale(-1 1)" opacity="1">
+        <ns0:path d="M12 12Q19 -1 26 7Q32 16 16 20Z" fill="#ff4fa3" stroke="#111111" stroke-width="1.8" />
+        <ns0:path d="M11 19l6 -6m4 3 3 -4" fill="none" stroke="#c85b2e" stroke-width="1.3" />
+      </ns0:g>
+      <ns0:circle cx="1" cy="1" r="3" fill="#ff4fa3" stroke="#111111" />
+      <ns0:path d="M-8 11Q-8 5 0 6Q8 5 8 11L6 17 0 25 -6 17Z" fill="#fffdf8" stroke="#111111" stroke-width="1.8" />
+      <ns0:circle cx="0" cy="13" r="3" fill="#ffe78d" stroke="#c85b2e" />
+    </ns0:g>
+    <ns0:path d="M30 54V37H49M175 37H194V54M30 126V143H49M175 143H194V126" fill="none" stroke="#fffdf8" stroke-width="2.6" />
+    <ns0:rect x="181" y="67" width="121" height="88" rx="9" fill="#fffdf8" stroke="#111111" />
+    <ns0:path d="M196 86H290M196 105H290M196 124H290M221 78V141M246 78V141M271 78V141" fill="none" stroke="#c85b2e" stroke-width="1" opacity=".25" />
+    <ns0:path d="M196 78V141H291" fill="none" stroke="#111111" stroke-width="1.8" />
+    <ns0:path d="M197 85H223V89H244V94H266V103H288" fill="none" stroke="#c85b2e" stroke-width="3.5" />
+    <ns0:path d="M197 85H211V100H232V110H248V122H273V131H288" fill="none" stroke="#ff4fa3" stroke-width="3.5" />
+    <ns0:path d="M235 85v8M277 99v8M220 96v8M258 118v8" fill="none" stroke="#111111" stroke-width="1.8" />
+    <ns0:path d="M208 43H230L240 33H262L272 43H291M220 43V67M251 33V67M283 43V67" fill="none" stroke="#111111" stroke-width="1.7" />
+    <ns0:rect x="209" y="32" width="22" height="22" rx="5" fill="#ffe78d" stroke="#111111" />
+    <ns0:path d="M215 43h10m-5 -5v10" fill="none" stroke="#c85b2e" stroke-width="3.2" />
+    <ns0:rect x="240" y="22" width="22" height="22" rx="5" fill="#ffe78d" stroke="#111111" />
+    <ns0:path d="M246 33h10m-5 -5v10" fill="none" stroke="#c85b2e" stroke-width="3.2" />
+    <ns0:rect x="272" y="32" width="22" height="22" rx="5" fill="#ffe78d" stroke="#111111" />
+    <ns0:path d="M278 43h10m-5 -5v10" fill="none" stroke="#c85b2e" stroke-width="3.2" />
+  </ns0:g>
+</ns0:svg>

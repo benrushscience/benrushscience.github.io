@@ -1,0 +1,69 @@
+<!-- Global improv group map -->
+<ns0:svg xmlns:ns0="http://www.w3.org/2000/svg" viewBox="0 0 320 180" role="img" aria-labelledby="title desc">
+  <ns0:title id="title">Global improv group map</ns0:title>
+  <ns0:desc id="desc">Speech bubble pins trace connections from Madison to improv communities around the world. Locations are illustrative.</ns0:desc>
+  <ns0:defs>
+    <ns0:pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse">
+      <ns0:path d="M0 16V0H16" fill="none" stroke="#c85b2e" stroke-opacity=".13" />
+    </ns0:pattern>
+    <ns0:linearGradient id="wash" x2="1" y2="1">
+      <ns0:stop stop-color="#ffe78d" stop-opacity=".52" />
+      <ns0:stop offset=".55" stop-color="#fffdf8" />
+      <ns0:stop offset="1" stop-color="#ff4fa3" stop-opacity=".17" />
+    </ns0:linearGradient>
+  </ns0:defs>
+  <ns0:rect width="320" height="180" fill="url(#wash)" />
+  <ns0:rect width="320" height="180" fill="url(#grid)" />
+  <ns0:g stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <ns0:path d="M12 42L21 33 44 34 52 25 64 30 76 23 89 30 85 41 95 38 104 49 96 55 90 53 78 65 77 75 70 68 61 71 65 82 76 84 81 91 73 91 57 81 46 69 40 55 44 48 33 42 18 49Z M95 22L115 15 133 20 123 32 106 42 101 31Z M79 92L92 86 105 92 109 99 125 104 121 117 113 120 108 134 99 140 96 153 102 162 91 158 87 141 89 123 79 115 74 101Z M139 75L150 65 165 66 176 72 190 70 195 85 205 86 199 95 193 100 193 112 188 114 184 127 172 134 166 122 166 112 161 102 163 96 145 96 135 87Z M142 61L145 54 154 53 151 46 160 36 173 32 175 44 181 39 190 41 211 28 222 33 233 24 245 32 260 29 268 36 286 33 307 42 291 48 284 56 277 51 270 64 262 67 266 76 254 86 248 82 248 93 254 101 245 102 235 87 227 79 219 96 215 94 209 78 202 77 206 84 195 88 187 71 177 66 172 60 168 64 160 57 155 63Z M136 45L141 42 144 51 136 51Z M273 64L281 54 279 65 272 71Z M198 117L204 109 201 124 196 126Z M238 102L253 112 264 115 248 116Z M256 102L265 96 267 108 259 110Z M275 108L289 112 294 119 283 116Z M251 131L263 124 268 118 277 122 282 117 293 133 286 147 278 149 271 140 251 145Z M306 143L311 147 300 158 296 156Z" fill="#ffe78d" stroke="#111111" stroke-width="1.45" />
+    <ns0:path d="M65 57Q100 -2 154 56Q213 -5 268 67M65 57Q43 115 104 121M154 56Q131 104 178 121M268 67Q317 92 281 139M154 56Q184 27 218 82" fill="none" stroke="#c85b2e" stroke-width="1.9" stroke-dasharray="3 5" />
+    <ns0:circle cx="154" cy="56" r="2.6" fill="#111111" stroke="#111111" />
+    <ns0:g transform="translate(154 56) scale(0.83)" opacity="1">
+      <ns0:path d="M0 0Q-11 -12 -11 -19A11 11 0 1 1 11 -19Q11 -12 0 0Z" fill="#ff4fa3" stroke="#111111" stroke-width="1.8" />
+      <ns0:path d="M-6 -22Q-6 -24 -4 -24H4Q6 -24 6 -22V-17Q6 -15 4 -15H0L-4 -12V-15Q-6 -15 -6 -17Z" fill="#fffdf8" stroke="#111111" stroke-width="1.2" />
+    </ns0:g>
+    <ns0:circle cx="104" cy="121" r="2.6" fill="#111111" stroke="#111111" />
+    <ns0:g transform="translate(104 121) scale(0.83)" opacity="1">
+      <ns0:path d="M0 0Q-11 -12 -11 -19A11 11 0 1 1 11 -19Q11 -12 0 0Z" fill="#ff4fa3" stroke="#111111" stroke-width="1.8" />
+      <ns0:path d="M-6 -22Q-6 -24 -4 -24H4Q6 -24 6 -22V-17Q6 -15 4 -15H0L-4 -12V-15Q-6 -15 -6 -17Z" fill="#fffdf8" stroke="#111111" stroke-width="1.2" />
+    </ns0:g>
+    <ns0:circle cx="178" cy="121" r="2.6" fill="#111111" stroke="#111111" />
+    <ns0:g transform="translate(178 121) scale(0.83)" opacity="1">
+      <ns0:path d="M0 0Q-11 -12 -11 -19A11 11 0 1 1 11 -19Q11 -12 0 0Z" fill="#ff4fa3" stroke="#111111" stroke-width="1.8" />
+      <ns0:path d="M-6 -22Q-6 -24 -4 -24H4Q6 -24 6 -22V-17Q6 -15 4 -15H0L-4 -12V-15Q-6 -15 -6 -17Z" fill="#fffdf8" stroke="#111111" stroke-width="1.2" />
+    </ns0:g>
+    <ns0:circle cx="218" cy="82" r="2.6" fill="#111111" stroke="#111111" />
+    <ns0:g transform="translate(218 82) scale(0.83)" opacity="1">
+      <ns0:path d="M0 0Q-11 -12 -11 -19A11 11 0 1 1 11 -19Q11 -12 0 0Z" fill="#ff4fa3" stroke="#111111" stroke-width="1.8" />
+      <ns0:path d="M-6 -22Q-6 -24 -4 -24H4Q6 -24 6 -22V-17Q6 -15 4 -15H0L-4 -12V-15Q-6 -15 -6 -17Z" fill="#fffdf8" stroke="#111111" stroke-width="1.2" />
+    </ns0:g>
+    <ns0:circle cx="268" cy="67" r="2.6" fill="#111111" stroke="#111111" />
+    <ns0:g transform="translate(268 67) scale(0.83)" opacity="1">
+      <ns0:path d="M0 0Q-11 -12 -11 -19A11 11 0 1 1 11 -19Q11 -12 0 0Z" fill="#ff4fa3" stroke="#111111" stroke-width="1.8" />
+      <ns0:path d="M-6 -22Q-6 -24 -4 -24H4Q6 -24 6 -22V-17Q6 -15 4 -15H0L-4 -12V-15Q-6 -15 -6 -17Z" fill="#fffdf8" stroke="#111111" stroke-width="1.2" />
+    </ns0:g>
+    <ns0:circle cx="281" cy="139" r="2.6" fill="#111111" stroke="#111111" />
+    <ns0:g transform="translate(281 139) scale(0.83)" opacity="1">
+      <ns0:path d="M0 0Q-11 -12 -11 -19A11 11 0 1 1 11 -19Q11 -12 0 0Z" fill="#ff4fa3" stroke="#111111" stroke-width="1.8" />
+      <ns0:path d="M-6 -22Q-6 -24 -4 -24H4Q6 -24 6 -22V-17Q6 -15 4 -15H0L-4 -12V-15Q-6 -15 -6 -17Z" fill="#fffdf8" stroke="#111111" stroke-width="1.2" />
+    </ns0:g>
+    <ns0:circle cx="65" cy="57" r="8" fill="#fffdf8" stroke="#c85b2e" />
+    <ns0:circle cx="65" cy="57" r="3" fill="#c85b2e" stroke="#111111" />
+    <ns0:g transform="translate(65 56) scale(1.24)" opacity="1">
+      <ns0:path d="M0 0Q-11 -12 -11 -19A11 11 0 1 1 11 -19Q11 -12 0 0Z" fill="#ff4fa3" stroke="#111111" stroke-width="1.8" />
+      <ns0:path d="M-6 -22Q-6 -24 -4 -24H4Q6 -24 6 -22V-17Q6 -15 4 -15H0L-4 -12V-15Q-6 -15 -6 -17Z" fill="#fffdf8" stroke="#111111" stroke-width="1.2" />
+    </ns0:g>
+    <ns0:path d="M65 57L38 87H15" fill="none" stroke="#111111" stroke-width="1.6" />
+    <ns0:rect x="9" y="87" width="65" height="20" rx="5" fill="#111111" stroke="#111111" />
+    <ns0:text x="41" y="101" text-anchor="middle" font-family="Arial,sans-serif" font-size="11" font-weight="bold" fill="#fffdf8">Madison</ns0:text>
+    <ns0:g transform="translate(35 134) scale(1.4)" opacity="1">
+      <ns0:path d="M0 -8Q1 -1 7 0Q1 1 0 8Q-1 1 -7 0Q-1 -1 0 -8Z" fill="#ffe78d" stroke="#111111" stroke-width="1.3" />
+    </ns0:g>
+    <ns0:g transform="translate(50 123) scale(0.75)" opacity="1">
+      <ns0:path d="M0 -8Q1 -1 7 0Q1 1 0 8Q-1 1 -7 0Q-1 -1 0 -8Z" fill="#ffe78d" stroke="#111111" stroke-width="1.3" />
+    </ns0:g>
+    <ns0:g transform="translate(219 133) scale(0.95)" opacity="1">
+      <ns0:path d="M0 -8Q1 -1 7 0Q1 1 0 8Q-1 1 -7 0Q-1 -1 0 -8Z" fill="#ffe78d" stroke="#111111" stroke-width="1.3" />
+    </ns0:g>
+  </ns0:g>
+</ns0:svg>
