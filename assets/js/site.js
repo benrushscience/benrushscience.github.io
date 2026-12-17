@@ -176,7 +176,8 @@
     ".card",
     ".science-section",
     ".cv-section",
-    "body:not(.workshops-page) .hero > .doc-content",
+    // Long stories and workshop pages can exceed the scroll reveal threshold.
+    "body:not(.workshops-page, .story-page) .hero > .doc-content",
     ".podcast-embed-wrap",
   ];
 
