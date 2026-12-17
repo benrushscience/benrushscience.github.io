@@ -6,6 +6,38 @@
   <title>Ben Rush | CV</title>
   <meta name="description" content="Curriculum vitae summary with downloadable documents." />
   <link rel="stylesheet" href="/assets/css/site.css" />
+  <style>
+    .cv-page .hero > h1 {
+      max-width: 13ch;
+      margin-left: auto;
+      margin-right: auto;
+      font-size: clamp(2.025rem, 1.41rem + 3.15vw, 4.275rem);
+      text-align: center;
+    }
+
+    .cv-page .hero > .cv-orcid {
+      display: block;
+      width: fit-content;
+      margin: 0 auto var(--space-3);
+      padding: 0.32rem 0.7rem;
+      border: 1px solid rgba(35, 24, 21, 0.12);
+      border-radius: var(--radius-pill);
+      background: rgba(255, 253, 248, 0.78);
+      color: var(--color-muted);
+      font-family: var(--font-sans);
+      font-size: var(--text-xs);
+      font-weight: 840;
+      letter-spacing: 0.1em;
+      line-height: 1.2;
+      text-align: center;
+      text-decoration: none;
+    }
+
+    .cv-page .hero > .cv-orcid:hover {
+      border-color: var(--accent-cv);
+      color: var(--color-primary);
+    }
+  </style>
 </head>
 <body class="cv-page">
   <header>
