@@ -1,17 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 84" role="img" aria-labelledby="title desc">
-  <title id="title">Quality control mini visualization</title>
-  <desc id="desc">Distribution bars, threshold, and an outlier flag for biomarker checking.</desc>
-  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M47 17v48h146" stroke="#111111" stroke-opacity="0.18" stroke-width="2"/>
-    <rect x="62" y="48" width="10" height="17" rx="5" fill="#ff4fa3"/>
-    <rect x="80" y="37" width="10" height="28" rx="5" fill="#ff4fa3" fill-opacity="0.82"/>
-    <rect x="98" y="25" width="10" height="40" rx="5" fill="#ffe78d"/>
-    <rect x="116" y="32" width="10" height="33" rx="5" fill="#ff4fa3" fill-opacity="0.86"/>
-    <rect x="134" y="45" width="10" height="20" rx="5" fill="#c85b2e" fill-opacity="0.84"/>
-    <path d="M55 36h104" stroke="#111111" stroke-opacity="0.13" stroke-dasharray="4 5"/>
-    <circle cx="174" cy="28" r="8" fill="#fffdf8" stroke="#c85b2e" stroke-width="2.5"/>
-    <path d="M169 28h10m-5-5v10" stroke="#c85b2e" stroke-width="2"/>
-    <path d="M160 35c6 8 12 12 22 13" stroke="#c85b2e" stroke-opacity="0.36" stroke-width="2"/>
-    <circle cx="101" cy="25" r="3" fill="#fffdf8"/>
+<!-- Site quality control -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 88" role="img" aria-labelledby="title desc">
+  <title id="title">Site quality control</title>
+  <desc id="desc">Three box plots show site distributions with a flagged outlier beyond the whiskers.</desc>
+  <g stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M33 14H192M33 31H192M33 48H192M33 65H192M65 11V72M99 11V72M133 11V72M167 11V72" fill="none" stroke="#c85b2e" stroke-width="1" opacity=".28" />
+    <path d="M33 8V73H198M28 14h5m-5 17h5m-5 17h5m-5 17h5M65 73v4m34 -4v4m34 -4v4m34 -4v4" fill="none" stroke="#111111" stroke-width="1.8" />
+    <path d="M59 20v43m-7 0h14m-14 -43h14" fill="none" stroke="#111111" stroke-width="1.8" />
+    <rect x="47" y="30" width="24" height="21" rx="2" fill="#ffe78d" stroke="#111111" />
+    <path d="M47 39h24" fill="none" stroke="#111111" stroke-width="2.6" />
+    <path d="M107 14v43m-7 0h14m-14 -43h14" fill="none" stroke="#111111" stroke-width="1.8" />
+    <rect x="95" y="24" width="24" height="21" rx="2" fill="#ff4fa3" stroke="#111111" />
+    <path d="M95 33h24" fill="none" stroke="#111111" stroke-width="2.6" />
+    <path d="M155 24v43m-7 0h14m-14 -43h14" fill="none" stroke="#111111" stroke-width="1.8" />
+    <rect x="143" y="34" width="24" height="21" rx="2" fill="#ffe78d" stroke="#111111" />
+    <path d="M143 43h24" fill="none" stroke="#111111" stroke-width="2.6" />
+    <circle cx="155" cy="11" r="4" fill="#c85b2e" stroke="#111111" />
+    <path d="M165 11h13v13" fill="none" stroke="#c85b2e" stroke-width="1.8" />
+    <circle cx="178" cy="28" r="8" fill="#ffe78d" stroke="#111111" />
+    <path d="M178 24v4m0 4v.1" fill="none" stroke="#111111" stroke-width="2.5" />
   </g>
 </svg>

@@ -1,0 +1,40 @@
+<!-- Amalgam anniversary -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 88" role="img" aria-labelledby="title desc">
+  <title id="title">Amalgam anniversary</title>
+  <desc id="desc">A pair of improvisers take the stage under a theater marquee with two stars.</desc>
+  <g stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M25 76H195M13 76h5m184 0h5" fill="none" stroke="#c85b2e" stroke-width="1.5" />
+    <path d="M23 76V8H91Q80 32 45 45L60 76ZM197 76V8H129Q140 32 175 45L160 76Z" fill="#ff4fa3" stroke="#111111" stroke-width="1.8" />
+    <path d="M44 9Q42 29 30 38M68 9Q59 31 39 39M32 48L39 75M175 9Q178 29 190 38M152 9Q161 31 181 39M188 48L181 75" fill="none" stroke="#c85b2e" stroke-width="2.3" />
+    <path d="M23 45H45M175 45H197" fill="none" stroke="#111111" stroke-width="4" />
+    <g transform="translate(35 24) scale(0.68)" opacity="1">
+      <g transform="translate(76 76) scale(1)" opacity="1">
+        <path d="M-11 0L-4 -22H5L17 0M-17 0h6m28 0h6" fill="none" stroke="#111111" stroke-width="4" />
+        <path d="M-7 -23L-10 -41Q-2 -47 7 -42L11 -23Z" fill="#ff4fa3" stroke="#111111" stroke-width="1.8" />
+        <circle cx="0" cy="-53" r="8" fill="#fffdf8" stroke="#111111" />
+        <path d="M-8 -52Q-10 -65 6 -60L9 -56L-2 -57Z" fill="#111111" stroke="#111111" stroke-width="1.8" />
+        <circle cx="4" cy="-52" r="1" fill="#111111" stroke="none" />
+        <path d="M-8 -39L-22 -30 -31 -42M6 -40L18 -29 32 -40" fill="none" stroke="#111111" stroke-width="3" />
+      </g>
+      <g transform="translate(144 76) scale(-1 1)" opacity="1">
+        <path d="M-11 0L-4 -22H5L17 0M-17 0h6m28 0h6" fill="none" stroke="#111111" stroke-width="4" />
+        <path d="M-7 -23L-10 -41Q-2 -47 7 -42L11 -23Z" fill="#ffe78d" stroke="#111111" stroke-width="1.8" />
+        <circle cx="0" cy="-53" r="8" fill="#fffdf8" stroke="#111111" />
+        <path d="M-8 -52Q-10 -65 6 -60L9 -56L-2 -57Z" fill="#111111" stroke="#111111" stroke-width="1.8" />
+        <circle cx="4" cy="-52" r="1" fill="#111111" stroke="none" />
+        <path d="M-8 -39L-22 -30 -31 -42M6 -40L18 -29 32 -40" fill="none" stroke="#111111" stroke-width="3" />
+      </g>
+    </g>
+    <rect x="67" y="5" width="86" height="23" rx="7" fill="#ffe78d" stroke="#111111" />
+    <circle cx="75" cy="16" r="2" fill="#fffdf8" stroke="#c85b2e" />
+    <circle cx="83" cy="16" r="2" fill="#fffdf8" stroke="#c85b2e" />
+    <circle cx="137" cy="16" r="2" fill="#fffdf8" stroke="#c85b2e" />
+    <circle cx="145" cy="16" r="2" fill="#fffdf8" stroke="#c85b2e" />
+    <g transform="translate(101 16) scale(1)" opacity="1">
+      <path d="M0 -8Q1 -1 7 0Q1 1 0 8Q-1 1 -7 0Q-1 -1 0 -8Z" fill="#ffe78d" stroke="#111111" stroke-width="1.3" />
+    </g>
+    <g transform="translate(118 16) scale(1)" opacity="1">
+      <path d="M0 -8Q1 -1 7 0Q1 1 0 8Q-1 1 -7 0Q-1 -1 0 -8Z" fill="#ffe78d" stroke="#111111" stroke-width="1.3" />
+    </g>
+  </g>
+</svg>

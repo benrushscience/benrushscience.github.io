@@ -1,15 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 84" role="img" aria-labelledby="title desc">
-  <title id="title">Radiology report AI mini visualization</title>
-  <desc id="desc">Highlighted report lines flow into model agreement nodes.</desc>
-  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
-    <rect x="45" y="16" width="54" height="52" rx="10" fill="#fffdf8" stroke="#111111" stroke-opacity="0.13"/>
-    <path d="M59 29h25M59 40h19M59 51h27" stroke="#111111" stroke-opacity="0.18" stroke-width="2"/>
-    <path d="M58 38h30" stroke="#ffe78d" stroke-opacity="0.75" stroke-width="7"/>
-    <path d="M102 42h32m0 0-7-7m7 7-7 7" stroke="#ff4fa3" stroke-opacity="0.64" stroke-width="2.5"/>
-    <circle cx="154" cy="30" r="8" fill="#ff4fa3"/>
-    <circle cx="176" cy="42" r="8" fill="#ffe78d"/>
-    <circle cx="154" cy="55" r="8" fill="#c85b2e"/>
-    <path d="M160 33l10 6M168 43l-9 8" stroke="#111111" stroke-opacity="0.16" stroke-width="2"/>
-    <path d="M151 55l3 3 7-8" stroke="#fffdf8" stroke-width="2.2"/>
+<!-- Radiology report consensus -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 88" role="img" aria-labelledby="title desc">
+  <title id="title">Radiology report consensus</title>
+  <desc id="desc">A highlighted report finding branches to three model votes that feed a consensus check.</desc>
+  <g stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="translate(20 12) scale(1)" opacity="1">
+      <path d="M0 0H42L56 14V64H0Z" fill="#fffdf8" stroke="#111111" stroke-width="1.8" />
+      <path d="M42 0V14H56Z" fill="#ffe78d" stroke="#111111" stroke-width="1.8" />
+      <path d="M9 10h18M9 16h10M9 26h37M9 45h22M9 53h37" fill="none" stroke="#111111" stroke-width="1.8" />
+      <rect x="6" y="31" width="44" height="9" rx="2" fill="#ffe78d" stroke="none" />
+      <path d="M10 35h29" fill="none" stroke="#c85b2e" stroke-width="2.3" />
+    </g>
+    <path d="M76 47H92L108 17H119M92 47H119M92 47L108 71H119M140 17L163 44 140 71M140 44H173" fill="none" stroke="#c85b2e" stroke-width="2" />
+    <circle cx="92" cy="47" r="4" fill="#ff4fa3" stroke="#111111" />
+    <g transform="translate(129 17) scale(1)" opacity="1">
+      <circle cx="0" cy="0" r="10" fill="#ffe78d" stroke="#111111" />
+      <path d="M-5 0l4 4 6 -8" fill="none" stroke="#111111" stroke-width="2.6" />
+    </g>
+    <g transform="translate(129 44) scale(1)" opacity="1">
+      <circle cx="0" cy="0" r="10" fill="#ffe78d" stroke="#111111" />
+      <path d="M-5 0l4 4 6 -8" fill="none" stroke="#111111" stroke-width="2.6" />
+    </g>
+    <circle cx="129" cy="71" r="10" fill="#fffdf8" stroke="#111111" />
+    <path d="M125 71h8" fill="none" stroke="#111111" stroke-width="1.8" />
+    <g transform="translate(189 44) scale(1.65)" opacity="1">
+      <circle cx="0" cy="0" r="10" fill="#ffe78d" stroke="#111111" />
+      <path d="M-5 0l4 4 6 -8" fill="none" stroke="#111111" stroke-width="2.6" />
+    </g>
   </g>
 </svg>

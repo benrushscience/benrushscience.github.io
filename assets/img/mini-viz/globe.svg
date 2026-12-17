@@ -1,0 +1,36 @@
+<!-- Global improv directory -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 88" role="img" aria-labelledby="title desc">
+  <title id="title">Global improv directory</title>
+  <desc id="desc">A globe with location pins linked to improv groups.</desc>
+  <g stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="translate(110 45) scale(1)" opacity="1">
+      <circle cx="0" cy="0" r="34" fill="#ffe78d" stroke="#111111" />
+      <path d="M0 -34C-32 -32 -32 32 0 34C32 32 32 -32 0 -34M0 -34V34M-34 0H34M-28 -19Q0 -9 28 -19M-28 19Q0 9 28 19" fill="none" stroke="#c85b2e" stroke-width="1.4" />
+    </g>
+    <g transform="translate(93 29) scale(0.84)" opacity="1">
+      <path d="M0 13Q-11 1 -11 -5A11 11 0 1 1 11 -5Q11 1 0 13Z" fill="#ff4fa3" stroke="#111111" stroke-width="1.8" />
+      <circle cx="0" cy="-5" r="4" fill="#fffdf8" stroke="#111111" />
+    </g>
+    <g transform="translate(127 54) scale(0.84)" opacity="1">
+      <path d="M0 13Q-11 1 -11 -5A11 11 0 1 1 11 -5Q11 1 0 13Z" fill="#ff4fa3" stroke="#111111" stroke-width="1.8" />
+      <circle cx="0" cy="-5" r="4" fill="#fffdf8" stroke="#111111" />
+    </g>
+    <g transform="translate(37 29) scale(1)" opacity="1">
+      <circle cx="0" cy="-6" r="6" fill="#fffdf8" stroke="#111111" />
+      <path d="M-11 12Q-11 1 0 1T11 12Z" fill="#ff4fa3" stroke="#111111" stroke-width="1.8" />
+    </g>
+    <g transform="translate(57 59) scale(1)" opacity="1">
+      <circle cx="0" cy="-6" r="6" fill="#fffdf8" stroke="#111111" />
+      <path d="M-11 12Q-11 1 0 1T11 12Z" fill="#ff4fa3" stroke="#111111" stroke-width="1.8" />
+    </g>
+    <g transform="translate(180 30) scale(1)" opacity="1">
+      <circle cx="0" cy="-6" r="6" fill="#fffdf8" stroke="#111111" />
+      <path d="M-11 12Q-11 1 0 1T11 12Z" fill="#ff4fa3" stroke="#111111" stroke-width="1.8" />
+    </g>
+    <g transform="translate(165 61) scale(1)" opacity="1">
+      <circle cx="0" cy="-6" r="6" fill="#fffdf8" stroke="#111111" />
+      <path d="M-11 12Q-11 1 0 1T11 12Z" fill="#ff4fa3" stroke="#111111" stroke-width="1.8" />
+    </g>
+    <path d="M52 26L85 31M71 59L97 42M136 51L168 34M135 60L150 63" fill="none" stroke="#111111" stroke-width="2" stroke-dasharray="3 4" />
+  </g>
+</svg>

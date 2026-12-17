@@ -1,15 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 84" role="img" aria-labelledby="title desc">
-  <title id="title">Survival prediction mini visualization</title>
-  <desc id="desc">Two abstract survival curves with a prediction marker.</desc>
-  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M43 18v47h154" stroke="#111111" stroke-opacity="0.18" stroke-width="2"/>
-    <path d="M52 27h30v8h26v9h26v8h26v7h26" stroke="#ff4fa3" stroke-width="3"/>
-    <path d="M52 24h22v13h26v11h31v9h28v6h27" stroke="#c85b2e" stroke-opacity="0.85" stroke-width="3"/>
-    <path d="M52 41h134" stroke="#111111" stroke-opacity="0.07"/>
-    <path d="M52 53h134" stroke="#111111" stroke-opacity="0.07"/>
-    <path d="M149 18v47" stroke="#ffe78d" stroke-opacity="0.86" stroke-width="2" stroke-dasharray="4 5"/>
-    <circle cx="149" cy="52" r="6" fill="#fffdf8" stroke="#ffe78d" stroke-width="3"/>
-    <circle cx="149" cy="44" r="4" fill="#ff4fa3"/>
-    <path d="M191 25h14m-7-7v14" stroke="#111111" stroke-opacity="0.16"/>
+<!-- OSCAR survival prediction -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 88" role="img" aria-labelledby="title desc">
+  <title id="title">OSCAR survival prediction</title>
+  <desc id="desc">A CT slice beside two illustrative stepwise survival curves with censoring marks.</desc>
+  <g stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="translate(45 42) scale(0.66)" opacity="1">
+      <path d="M-51 0C-51 -45 51 -45 51 0Q51 33 0 33T-51 0Z" fill="#ffe78d" stroke="#111111" stroke-width="1.8" />
+      <path d="M-43 0C-43 -35 43 -35 43 0Q43 25 0 25T-43 0Z" fill="#ff4fa3" stroke="#111111" stroke-width="1.8" />
+      <path d="M-37 -2C-36 -29 36 -29 37 -2Q37 12 20 12L0 6 -20 12Q-37 12 -37 -2Z" fill="#fffdf8" stroke="#111111" stroke-width="1.8" />
+      <path d="M-32 -5Q-22 -22 3 -15L-6 -4Q-19 7 -32 -5Z" fill="#c85b2e" stroke="#c85b2e" stroke-width="1.8" />
+      <path d="M9 -13q15 -4 20 7Q26 1 16 -4L7 -2Z" fill="#ffe78d" stroke="#c85b2e" stroke-width="1.3" />
+      <g transform="scale(1 1)" opacity="1">
+        <path d="M12 12Q19 -1 26 7Q32 16 16 20Z" fill="#ff4fa3" stroke="#111111" stroke-width="1.8" />
+        <path d="M11 19l6 -6m4 3 3 -4" fill="none" stroke="#c85b2e" stroke-width="1.3" />
+      </g>
+      <g transform="scale(-1 1)" opacity="1">
+        <path d="M12 12Q19 -1 26 7Q32 16 16 20Z" fill="#ff4fa3" stroke="#111111" stroke-width="1.8" />
+        <path d="M11 19l6 -6m4 3 3 -4" fill="none" stroke="#c85b2e" stroke-width="1.3" />
+      </g>
+      <circle cx="1" cy="1" r="3" fill="#ff4fa3" stroke="#111111" />
+      <path d="M-8 11Q-8 5 0 6Q8 5 8 11L6 17 0 25 -6 17Z" fill="#fffdf8" stroke="#111111" stroke-width="1.8" />
+      <circle cx="0" cy="13" r="3" fill="#ffe78d" stroke="#c85b2e" />
+    </g>
+    <g transform="translate(71 6) scale(0.73)" opacity="1">
+      <path d="M33 14H192M33 31H192M33 48H192M33 65H192M65 11V72M99 11V72M133 11V72M167 11V72" fill="none" stroke="#c85b2e" stroke-width="1" opacity=".28" />
+      <path d="M33 8V73H198M28 14h5m-5 17h5m-5 17h5m-5 17h5M65 73v4m34 -4v4m34 -4v4m34 -4v4" fill="none" stroke="#111111" stroke-width="1.8" />
+    </g>
+    <path d="M96 16H119V21H147V28H170V36H210" fill="none" stroke="#c85b2e" stroke-width="3.4" />
+    <path d="M96 16H109V29H128V38H142V47H174V54H201" fill="none" stroke="#ff4fa3" stroke-width="3.4" />
+    <path d="M132 17v8m53 7v8M118 25v8m40 14v8M193 50v8" fill="none" stroke="#111111" stroke-width="1.8" />
   </g>
 </svg>

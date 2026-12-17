@@ -1,17 +1,44 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 84" role="img" aria-labelledby="title desc">
-  <title id="title">CT biomarker mini visualization</title>
-  <desc id="desc">Abstract axial CT slice with segmentation rings, biomarker points, and a measurement caliper.</desc>
-  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M73 44c4-18 25-29 49-27 26 3 48 14 50 28 2 17-23 28-53 27-31-1-51-11-46-28Z" fill="#fffdf8" stroke="#111111" stroke-opacity="0.12"/>
-    <path d="M90 43c2-11 15-19 31-18 17 1 31 9 32 20 1 12-14 20-33 20-20 0-33-9-30-22Z" fill="#ffe78d" fill-opacity="0.18" stroke="#c85b2e" stroke-opacity="0.22"/>
-    <path d="M103 44c1-9 9-15 18-14 10 1 18 7 18 16 0 9-8 15-19 15-11 0-19-7-17-17Z" fill="#ff4fa3" fill-opacity="0.12" stroke="#ff4fa3" stroke-opacity="0.42" stroke-width="2"/>
-    <circle cx="120" cy="46" r="11" fill="#fffdf8" stroke="#ff4fa3" stroke-opacity="0.34" stroke-width="4"/>
-    <path d="M105 24c7-5 20-6 30-2" stroke="#111111" stroke-opacity="0.10"/>
-    <path d="M141 35h29" stroke="#ffe78d" stroke-width="4"/>
-    <path d="M143 35h-8m35 0h-8" stroke="#c85b2e" stroke-opacity="0.40" stroke-width="1.5"/>
-    <path d="M59 49h18m-9-9v18" stroke="#111111" stroke-opacity="0.16"/>
-    <circle cx="73" cy="43" r="5" fill="#ff4fa3" stroke="none"/>
-    <circle cx="151" cy="57" r="4" fill="#c85b2e" stroke="none" opacity="0.88"/>
-    <circle cx="96" cy="61" r="3.5" fill="#ffe78d" stroke="none"/>
+<!-- Turning scans into biomarkers -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 88" role="img" aria-labelledby="title desc">
+  <title id="title">Turning scans into biomarkers</title>
+  <desc id="desc">A CT scanner and patient table beside a segmented abdominal scan on a workstation.</desc>
+  <g stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M25 76H195M13 76h5m184 0h5" fill="none" stroke="#c85b2e" stroke-width="1.5" />
+    <g transform="translate(24 8) scale(1)" opacity="1">
+      <rect x="0" y="0" width="82" height="68" rx="17" fill="#ffe78d" stroke="#111111" />
+      <rect x="10" y="0" width="77" height="68" rx="17" fill="#fffdf8" stroke="#111111" />
+      <circle cx="48" cy="34" r="28" fill="#ff4fa3" stroke="#111111" />
+      <circle cx="48" cy="34" r="21" fill="#111111" stroke="#111111" />
+      <rect x="41" y="2" width="14" height="4" rx="2" fill="#111111" stroke="#111111" />
+      <circle cx="79" cy="23" r="2" fill="#c85b2e" stroke="#c85b2e" />
+      <path d="M76 31h6m-6 5h6M22 53h6m-6 4h6" fill="none" stroke="#111111" stroke-width="1.8" />
+    </g>
+    <path d="M60 58L51 76H18L50 58Z" fill="#c85b2e" stroke="#111111" stroke-width="1.8" />
+    <path d="M62 50H82L50 67H12L48 50Z" fill="#fffdf8" stroke="#111111" stroke-width="1.8" />
+    <path d="M19 63H48L70 52" fill="none" stroke="#ff4fa3" stroke-width="3" />
+    <g transform="translate(117 40) scale(0.85)" opacity="1">
+      <path d="M0 0h19m-6 -6 6 6 -6 6" fill="none" stroke="#c85b2e" stroke-width="2.4" />
+    </g>
+    <rect x="143" y="15" width="64" height="49" rx="5" fill="#111111" stroke="#111111" />
+    <g transform="translate(175 39) scale(0.55)" opacity="1">
+      <path d="M-51 0C-51 -45 51 -45 51 0Q51 33 0 33T-51 0Z" fill="#ffe78d" stroke="#111111" stroke-width="1.8" />
+      <path d="M-43 0C-43 -35 43 -35 43 0Q43 25 0 25T-43 0Z" fill="#ff4fa3" stroke="#111111" stroke-width="1.8" />
+      <path d="M-37 -2C-36 -29 36 -29 37 -2Q37 12 20 12L0 6 -20 12Q-37 12 -37 -2Z" fill="#fffdf8" stroke="#111111" stroke-width="1.8" />
+      <path d="M-32 -5Q-22 -22 3 -15L-6 -4Q-19 7 -32 -5Z" fill="#c85b2e" stroke="#c85b2e" stroke-width="1.8" />
+      <path d="M9 -13q15 -4 20 7Q26 1 16 -4L7 -2Z" fill="#ffe78d" stroke="#c85b2e" stroke-width="1.3" />
+      <g transform="scale(1 1)" opacity="1">
+        <path d="M12 12Q19 -1 26 7Q32 16 16 20Z" fill="#ff4fa3" stroke="#111111" stroke-width="1.8" />
+        <path d="M11 19l6 -6m4 3 3 -4" fill="none" stroke="#c85b2e" stroke-width="1.3" />
+      </g>
+      <g transform="scale(-1 1)" opacity="1">
+        <path d="M12 12Q19 -1 26 7Q32 16 16 20Z" fill="#ff4fa3" stroke="#111111" stroke-width="1.8" />
+        <path d="M11 19l6 -6m4 3 3 -4" fill="none" stroke="#c85b2e" stroke-width="1.3" />
+      </g>
+      <circle cx="1" cy="1" r="3" fill="#ff4fa3" stroke="#111111" />
+      <path d="M-8 11Q-8 5 0 6Q8 5 8 11L6 17 0 25 -6 17Z" fill="#fffdf8" stroke="#111111" stroke-width="1.8" />
+      <circle cx="0" cy="13" r="3" fill="#ffe78d" stroke="#c85b2e" />
+    </g>
+    <path d="M169 64l-3 10h18l-3 -10Z" fill="#ffe78d" stroke="#111111" stroke-width="1.8" />
+    <path d="M159 75h32" fill="none" stroke="#111111" stroke-width="3" />
   </g>
 </svg>

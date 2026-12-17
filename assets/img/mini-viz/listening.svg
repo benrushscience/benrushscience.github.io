@@ -1,0 +1,18 @@
+<!-- Listening and empathy -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 88" role="img" aria-labelledby="title desc">
+  <title id="title">Listening and empathy</title>
+  <desc id="desc">A speaker shares an idea with a listener, represented by an ear and sound waves.</desc>
+  <g stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="translate(43 51) scale(2)" opacity="1">
+      <circle cx="0" cy="-6" r="6" fill="#fffdf8" stroke="#111111" />
+      <path d="M-11 12Q-11 1 0 1T11 12Z" fill="#ff4fa3" stroke="#111111" stroke-width="1.8" />
+    </g>
+    <g transform="translate(61 11) scale(0.93)" opacity="1">
+      <path d="M7 0H49Q56 0 56 7V24Q56 31 49 31H24L12 40V31H7Q0 31 0 24V7Q0 0 7 0Z" fill="#ffe78d" stroke="#111111" stroke-width="1.8" />
+      <path d="M11 11h34M11 20h21" fill="none" stroke="#111111" stroke-width="1.8" />
+    </g>
+    <path d="M124 33q10 10 0 20M132 26q17 17 0 34" fill="none" stroke="#c85b2e" stroke-width="3" />
+    <path d="M147 35C146 1 201 1 196 38Q195 47 183 56C174 61 180 78 162 76Q148 74 151 62" fill="#ffe78d" stroke="#111111" stroke-width="1.8" />
+    <path d="M156 34C158 9 192 21 185 38Q182 46 173 49Q167 52 166 60M158 30Q177 36 161 46" fill="none" stroke="#111111" stroke-width="3" />
+  </g>
+</svg>

@@ -1,0 +1,25 @@
+<!-- Improv video -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 88" role="img" aria-labelledby="title desc">
+  <title id="title">Improv video</title>
+  <desc id="desc">A mobile video player framed by laughter marks and a heart reaction.</desc>
+  <g stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="82" y="5" width="56" height="78" rx="9" fill="#fffdf8" stroke="#111111" />
+    <rect x="87" y="15" width="46" height="55" rx="4" fill="#ffe78d" stroke="#111111" />
+    <path d="M104 10h12M104 76h12" fill="none" stroke="#111111" stroke-width="2.6" />
+    <circle cx="110" cy="42" r="16" fill="#fffdf8" stroke="#111111" />
+    <g transform="translate(111 42) scale(0.8)" opacity="1">
+      <path d="M-6 -10L10 0 -6 10Z" fill="#111111" stroke="#111111" stroke-width="1.8" />
+    </g>
+    <g transform="translate(64 40) scale(1.35)" opacity="1">
+      <path d="M-9 0l-9 -5M-4 -6l-3 -11M3 -6l6 -8" fill="none" stroke="#c85b2e" stroke-width="2.6" />
+    </g>
+    <g transform="translate(33 44) scale(0.72)" opacity="1">
+      <path d="M7 0H49Q56 0 56 7V24Q56 31 49 31H24L12 40V31H7Q0 31 0 24V7Q0 0 7 0Z" fill="#ffe78d" stroke="#111111" stroke-width="1.8" />
+      <path d="M11 11h34M11 20h21" fill="none" stroke="#111111" stroke-width="1.8" />
+    </g>
+    <path d="M165 54Q133 31 150 23Q158 20 165 30Q176 13 185 26Q193 36 165 54Z" fill="#ff4fa3" stroke="#111111" stroke-width="1.8" />
+    <g transform="translate(159 69) scale(1)" opacity="1">
+      <path d="M0 -8Q1 -1 7 0Q1 1 0 8Q-1 1 -7 0Q-1 -1 0 -8Z" fill="#ffe78d" stroke="#111111" stroke-width="1.3" />
+    </g>
+  </g>
+</svg>

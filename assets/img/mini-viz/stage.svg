@@ -1,0 +1,35 @@
+<!-- Stage presence -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 88" role="img" aria-labelledby="title desc">
+  <title id="title">Stage presence</title>
+  <desc id="desc">A solo speaker addresses an audience from a spotlight between curtains.</desc>
+  <g stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M92 9H128L160 76H60Z" fill="#ffe78d" stroke="none" stroke-width="1.8" />
+    <path d="M25 76H195M13 76h5m184 0h5" fill="none" stroke="#c85b2e" stroke-width="1.5" />
+    <path d="M23 76V8H91Q80 32 45 45L60 76ZM197 76V8H129Q140 32 175 45L160 76Z" fill="#ff4fa3" stroke="#111111" stroke-width="1.8" />
+    <path d="M44 9Q42 29 30 38M68 9Q59 31 39 39M32 48L39 75M175 9Q178 29 190 38M152 9Q161 31 181 39M188 48L181 75" fill="none" stroke="#c85b2e" stroke-width="2.3" />
+    <path d="M23 45H45M175 45H197" fill="none" stroke="#111111" stroke-width="4" />
+    <g transform="translate(110 66) scale(0.84)" opacity="1">
+      <path d="M-11 0L-4 -22H5L17 0M-17 0h6m28 0h6" fill="none" stroke="#111111" stroke-width="4" />
+      <path d="M-7 -23L-10 -41Q-2 -47 7 -42L11 -23Z" fill="#ff4fa3" stroke="#111111" stroke-width="1.8" />
+      <circle cx="0" cy="-53" r="8" fill="#fffdf8" stroke="#111111" />
+      <path d="M-8 -52Q-10 -65 6 -60L9 -56L-2 -57Z" fill="#111111" stroke="#111111" stroke-width="1.8" />
+      <circle cx="4" cy="-52" r="1" fill="#111111" stroke="none" />
+      <path d="M-8 -39L-22 -30 -31 -42M6 -40L18 -29 32 -40" fill="none" stroke="#111111" stroke-width="3" />
+    </g>
+    <g transform="translate(83 71) scale(0.92)" opacity="1">
+      <circle cx="0" cy="-6" r="6" fill="#fffdf8" stroke="#111111" />
+      <path d="M-11 12Q-11 1 0 1T11 12Z" fill="#ff4fa3" stroke="#111111" stroke-width="1.8" />
+    </g>
+    <g transform="translate(110 71) scale(0.92)" opacity="1">
+      <circle cx="0" cy="-6" r="6" fill="#fffdf8" stroke="#111111" />
+      <path d="M-11 12Q-11 1 0 1T11 12Z" fill="#ff4fa3" stroke="#111111" stroke-width="1.8" />
+    </g>
+    <g transform="translate(137 71) scale(0.92)" opacity="1">
+      <circle cx="0" cy="-6" r="6" fill="#fffdf8" stroke="#111111" />
+      <path d="M-11 12Q-11 1 0 1T11 12Z" fill="#ff4fa3" stroke="#111111" stroke-width="1.8" />
+    </g>
+    <g transform="translate(140 31) scale(0.55)" opacity="1">
+      <path d="M-9 0l-9 -5M-4 -6l-3 -11M3 -6l6 -8" fill="none" stroke="#c85b2e" stroke-width="2.6" />
+    </g>
+  </g>
+</svg>

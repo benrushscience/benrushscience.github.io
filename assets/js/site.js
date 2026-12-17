@@ -229,7 +229,7 @@
     ".card",
     ".science-section",
     ".cv-section",
-    ".hero > .doc-content",
+    "body:not(.workshops-page) .hero > .doc-content",
     ".podcast-embed-wrap",
   ];
 

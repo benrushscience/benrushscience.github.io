@@ -1,16 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 84" role="img" aria-labelledby="title desc">
-  <title id="title">Claim strength mini visualization</title>
-  <desc id="desc">Evidence fragments pass through a guardrail into a cautious communication mark.</desc>
-  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
-    <circle cx="57" cy="28" r="5" fill="#ffe78d"/>
-    <circle cx="72" cy="48" r="5" fill="#ff4fa3"/>
-    <circle cx="91" cy="34" r="5" fill="#c85b2e"/>
-    <path d="M62 31c19 3 30 11 43 24M78 47c12 2 21 5 31 10M95 36c10 7 16 12 22 21" stroke="#111111" stroke-opacity="0.12" stroke-width="2"/>
-    <path d="M120 19v46" stroke="#111111" stroke-opacity="0.16" stroke-width="2"/>
-    <path d="M112 26h16M112 42h16M112 58h16" stroke="#ff4fa3" stroke-opacity="0.54" stroke-width="2.5"/>
-    <path d="M136 42h39" stroke="#ffe78d" stroke-width="4"/>
-    <path d="M175 42h14m0 0-6-6m6 6-6 6" stroke="#ffe78d" stroke-width="2"/>
-    <circle cx="158" cy="42" r="13" fill="#fffdf8" stroke="#ff4fa3" stroke-width="2.5"/>
-    <path d="M153 42l4 4 9-10" stroke="#c85b2e" stroke-width="2.4"/>
+<!-- Interpreting clinical evidence -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 88" role="img" aria-labelledby="title desc">
+  <title id="title">Interpreting clinical evidence</title>
+  <desc id="desc">An interval plot with a reference line leads to a reviewed statement.</desc>
+  <g stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="17" y="12" width="76" height="63" rx="4" fill="#fffdf8" stroke="#111111" />
+    <path d="M55 19V69" fill="none" stroke="#c85b2e" stroke-width="1.6" stroke-dasharray="3 4" />
+    <path d="M27 26h36m0 -4v8m-36 -8v8" fill="none" stroke="#111111" stroke-width="1.8" />
+    <circle cx="45" cy="26" r="4" fill="#ff4fa3" stroke="#111111" />
+    <path d="M39 43h36m0 -4v8m-36 -8v8" fill="none" stroke="#111111" stroke-width="1.8" />
+    <circle cx="57" cy="43" r="4" fill="#ff4fa3" stroke="#111111" />
+    <path d="M48 60h36m0 -4v8m-36 -8v8" fill="none" stroke="#111111" stroke-width="1.8" />
+    <circle cx="66" cy="60" r="4" fill="#ff4fa3" stroke="#111111" />
+    <g transform="translate(102 44) scale(1)" opacity="1">
+      <path d="M0 0h19m-6 -6 6 6 -6 6" fill="none" stroke="#c85b2e" stroke-width="2.4" />
+    </g>
+    <g transform="translate(132 20) scale(1.2)" opacity="1">
+      <path d="M7 0H49Q56 0 56 7V24Q56 31 49 31H24L12 40V31H7Q0 31 0 24V7Q0 0 7 0Z" fill="#ffe78d" stroke="#111111" stroke-width="1.8" />
+      <path d="M11 11h34M11 20h21" fill="none" stroke="#111111" stroke-width="1.8" />
+    </g>
+    <g transform="translate(192 59) scale(1.25)" opacity="1">
+      <circle cx="0" cy="0" r="10" fill="#ffe78d" stroke="#111111" />
+      <path d="M-5 0l4 4 6 -8" fill="none" stroke="#111111" stroke-width="2.6" />
+    </g>
   </g>
 </svg>

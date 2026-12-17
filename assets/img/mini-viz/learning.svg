@@ -1,14 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 84" role="img" aria-labelledby="title desc">
-  <title id="title">Applied learning mini visualization</title>
-  <desc id="desc">Workshop stage arc with interactive speech bubbles and practice loop.</desc>
-  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M54 59c22-28 109-28 131 0" stroke="#111111" stroke-opacity="0.14" stroke-width="2"/>
-    <path d="M65 59h110" stroke="#ffe78d" stroke-opacity="0.80" stroke-width="4"/>
-    <path d="M78 25h45c7 0 12 5 12 12s-5 12-12 12h-20l-13 10 4-10H78c-7 0-12-5-12-12s5-12 12-12Z" fill="#fffdf8" stroke="#ff4fa3" stroke-width="2.5"/>
-    <path d="M129 18h35c6 0 11 5 11 11s-5 11-11 11h-13l-10 8 3-8h-15c-6 0-11-5-11-11s5-11 11-11Z" fill="#fffdf8" stroke="#c85b2e" stroke-opacity="0.78" stroke-width="2.5"/>
-    <path d="M96 34v8m-4-4h8" stroke="#ff4fa3" stroke-width="2.5"/>
-    <path d="M145 27v8m-4-4h8" stroke="#ffe78d" stroke-width="2.5"/>
-    <circle cx="73" cy="60" r="5" fill="#ff4fa3"/>
-    <circle cx="166" cy="60" r="5" fill="#c85b2e"/>
+<!-- Interactive teaching -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 88" role="img" aria-labelledby="title desc">
+  <title id="title">Interactive teaching</title>
+  <desc id="desc">A facilitator points to a presentation board while a participant asks a question.</desc>
+  <g stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M25 76H195M13 76h5m184 0h5" fill="none" stroke="#c85b2e" stroke-width="1.5" />
+    <g transform="translate(53 75) scale(0.92)" opacity="1">
+      <path d="M-11 0L-4 -22H5L17 0M-17 0h6m28 0h6" fill="none" stroke="#111111" stroke-width="4" />
+      <path d="M-7 -23L-10 -41Q-2 -47 7 -42L11 -23Z" fill="#ff4fa3" stroke="#111111" stroke-width="1.8" />
+      <circle cx="0" cy="-53" r="8" fill="#fffdf8" stroke="#111111" />
+      <path d="M-8 -52Q-10 -65 6 -60L9 -56L-2 -57Z" fill="#111111" stroke="#111111" stroke-width="1.8" />
+      <circle cx="4" cy="-52" r="1" fill="#111111" stroke="none" />
+      <path d="M-8 -39L-22 -30 -31 -42M6 -40L18 -29 32 -40" fill="none" stroke="#111111" stroke-width="3" />
+    </g>
+    <rect x="78" y="9" width="71" height="45" rx="4" fill="#fffdf8" stroke="#111111" />
+    <path d="M90 43l11 -13 10 6 22 -17m-9 0h9v9" fill="none" stroke="#c85b2e" stroke-width="3" />
+    <circle cx="101" cy="30" r="4" fill="#ffe78d" stroke="#111111" />
+    <circle cx="111" cy="36" r="4" fill="#ff4fa3" stroke="#111111" />
+    <g transform="translate(83 71) scale(0.92)" opacity="1">
+      <circle cx="0" cy="-6" r="6" fill="#fffdf8" stroke="#111111" />
+      <path d="M-11 12Q-11 1 0 1T11 12Z" fill="#ff4fa3" stroke="#111111" stroke-width="1.8" />
+    </g>
+    <g transform="translate(110 71) scale(0.92)" opacity="1">
+      <circle cx="0" cy="-6" r="6" fill="#fffdf8" stroke="#111111" />
+      <path d="M-11 12Q-11 1 0 1T11 12Z" fill="#ff4fa3" stroke="#111111" stroke-width="1.8" />
+    </g>
+    <g transform="translate(137 71) scale(0.92)" opacity="1">
+      <circle cx="0" cy="-6" r="6" fill="#fffdf8" stroke="#111111" />
+      <path d="M-11 12Q-11 1 0 1T11 12Z" fill="#ff4fa3" stroke="#111111" stroke-width="1.8" />
+    </g>
+    <g transform="translate(155 19) scale(0.9)" opacity="1">
+      <path d="M7 0H49Q56 0 56 7V24Q56 31 49 31H24L12 40V31H7Q0 31 0 24V7Q0 0 7 0Z" fill="#ffe78d" stroke="#111111" stroke-width="1.8" />
+      <path d="M11 11h34M11 20h21" fill="none" stroke="#111111" stroke-width="1.8" />
+    </g>
   </g>
 </svg>

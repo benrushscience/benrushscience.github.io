@@ -1,0 +1,22 @@
+<!-- Big Honey improv festival -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 88" role="img" aria-labelledby="title desc">
+  <title id="title">Big Honey improv festival</title>
+  <desc id="desc">A bee flies across a festival stage beneath a string of pennants.</desc>
+  <g stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M25 76H195M13 76h5m184 0h5" fill="none" stroke="#c85b2e" stroke-width="1.5" />
+    <path d="M23 76V8H91Q80 32 45 45L60 76ZM197 76V8H129Q140 32 175 45L160 76Z" fill="#ff4fa3" stroke="#111111" stroke-width="1.8" />
+    <path d="M44 9Q42 29 30 38M68 9Q59 31 39 39M32 48L39 75M175 9Q178 29 190 38M152 9Q161 31 181 39M188 48L181 75" fill="none" stroke="#c85b2e" stroke-width="2.3" />
+    <path d="M23 45H45M175 45H197" fill="none" stroke="#111111" stroke-width="4" />
+    <path d="M49 9Q110 29 171 9" fill="none" stroke="#111111" stroke-width="1.8" />
+    <path d="M76 16l6 13 9 -11M103 19l7 12 7 -12M129 18l9 11 6 -13" fill="#ffe78d" stroke="#111111" stroke-width="1.8" />
+    <g transform="translate(115 55) scale(1)" opacity="1">
+      <path d="M0 -8Q-29 -38 -29 -14Q-28 0 0 -8Q29 -38 29 -14Q28 0 0 -8Z" fill="#fffdf8" stroke="#111111" stroke-width="1.8" />
+      <path d="M-22 2Q-18 -17 5 -12Q26 -7 17 10Q11 22 -17 12Z" fill="#ffe78d" stroke="#111111" stroke-width="1.8" />
+      <path d="M-12 -8Q-17 3 -12 13M2 -11Q-3 2 2 15" fill="none" stroke="#111111" stroke-width="5" />
+      <circle cx="16" cy="0" r="10" fill="#ff4fa3" stroke="#111111" />
+      <circle cx="20" cy="-2" r="1.6" fill="#111111" stroke="none" />
+      <path d="M17 4q3 2 6 -1" fill="none" stroke="#111111" stroke-width="1.8" />
+    </g>
+    <path d="M58 50Q75 37 77 55T60 55Q61 70 93 61" fill="none" stroke="#111111" stroke-width="1.6" stroke-dasharray="3 4" />
+  </g>
+</svg>

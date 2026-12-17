@@ -1,14 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 84" role="img" aria-labelledby="title desc">
-  <title id="title">Collaboration network mini visualization</title>
-  <desc id="desc">A central shared node connected to collaborators and community points.</desc>
-  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M78 29 118 43 163 24M78 29 70 58 118 43M118 43l48 24M118 43l-4-25M163 24l3 43" stroke="#111111" stroke-opacity="0.16" stroke-width="2"/>
-    <circle cx="118" cy="43" r="12" fill="#ffe78d" fill-opacity="0.72" stroke="#111111" stroke-opacity="0.12"/>
-    <circle cx="78" cy="29" r="8" fill="#ff4fa3"/>
-    <circle cx="70" cy="58" r="7" fill="#ff4fa3" fill-opacity="0.86"/>
-    <circle cx="163" cy="24" r="7" fill="#ff4fa3"/>
-    <circle cx="166" cy="67" r="8" fill="#c85b2e"/>
-    <circle cx="114" cy="18" r="5" fill="#ffe78d"/>
-    <path d="M46 43h20m108 0h20" stroke="#111111" stroke-opacity="0.10"/>
+<!-- Ensemble improv -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 88" role="img" aria-labelledby="title desc">
+  <title id="title">Ensemble improv</title>
+  <desc id="desc">Two performers mirror one another and meet hands in the middle of a scene.</desc>
+  <g stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M25 76H195M13 76h5m184 0h5" fill="none" stroke="#c85b2e" stroke-width="1.5" />
+    <g transform="translate(76 76) scale(1)" opacity="1">
+      <path d="M-11 0L-4 -22H5L17 0M-17 0h6m28 0h6" fill="none" stroke="#111111" stroke-width="4" />
+      <path d="M-7 -23L-10 -41Q-2 -47 7 -42L11 -23Z" fill="#ff4fa3" stroke="#111111" stroke-width="1.8" />
+      <circle cx="0" cy="-53" r="8" fill="#fffdf8" stroke="#111111" />
+      <path d="M-8 -52Q-10 -65 6 -60L9 -56L-2 -57Z" fill="#111111" stroke="#111111" stroke-width="1.8" />
+      <circle cx="4" cy="-52" r="1" fill="#111111" stroke="none" />
+      <path d="M-8 -39L-22 -30 -31 -42M6 -40L18 -29 32 -40" fill="none" stroke="#111111" stroke-width="3" />
+    </g>
+    <g transform="translate(144 76) scale(-1 1)" opacity="1">
+      <path d="M-11 0L-4 -22H5L17 0M-17 0h6m28 0h6" fill="none" stroke="#111111" stroke-width="4" />
+      <path d="M-7 -23L-10 -41Q-2 -47 7 -42L11 -23Z" fill="#ffe78d" stroke="#111111" stroke-width="1.8" />
+      <circle cx="0" cy="-53" r="8" fill="#fffdf8" stroke="#111111" />
+      <path d="M-8 -52Q-10 -65 6 -60L9 -56L-2 -57Z" fill="#111111" stroke="#111111" stroke-width="1.8" />
+      <circle cx="4" cy="-52" r="1" fill="#111111" stroke="none" />
+      <path d="M-8 -39L-22 -30 -31 -42M6 -40L18 -29 32 -40" fill="none" stroke="#111111" stroke-width="3" />
+    </g>
+    <g transform="translate(110 28) scale(1)" opacity="1">
+      <path d="M-9 0l-9 -5M-4 -6l-3 -11M3 -6l6 -8" fill="none" stroke="#c85b2e" stroke-width="2.6" />
+    </g>
+    <g transform="translate(30 23) scale(1)" opacity="1">
+      <path d="M0 -8Q1 -1 7 0Q1 1 0 8Q-1 1 -7 0Q-1 -1 0 -8Z" fill="#ffe78d" stroke="#111111" stroke-width="1.3" />
+    </g>
+    <g transform="translate(186 45) scale(0.8)" opacity="1">
+      <path d="M0 -8Q1 -1 7 0Q1 1 0 8Q-1 1 -7 0Q-1 -1 0 -8Z" fill="#ffe78d" stroke="#111111" stroke-width="1.3" />
+    </g>
   </g>
 </svg>

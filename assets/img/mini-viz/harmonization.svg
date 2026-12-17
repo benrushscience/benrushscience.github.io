@@ -1,21 +1,94 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 84" role="img" aria-labelledby="title desc">
-  <title id="title">Multi-site harmonization mini visualization</title>
-  <desc id="desc">Three site inputs align into a single shared dataset.</desc>
-  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
-    <rect x="32" y="22" width="28" height="32" rx="8" fill="#fffdf8" stroke="#111111" stroke-opacity="0.12"/>
-    <rect x="32" y="58" width="28" height="6" rx="3" fill="#ff4fa3" fill-opacity="0.22" stroke="none"/>
-    <rect x="76" y="16" width="28" height="32" rx="8" fill="#fffdf8" stroke="#111111" stroke-opacity="0.12"/>
-    <rect x="76" y="52" width="28" height="6" rx="3" fill="#ffe78d" fill-opacity="0.58" stroke="none"/>
-    <rect x="120" y="24" width="28" height="32" rx="8" fill="#fffdf8" stroke="#111111" stroke-opacity="0.12"/>
-    <rect x="120" y="60" width="28" height="6" rx="3" fill="#c85b2e" fill-opacity="0.32" stroke="none"/>
-    <path d="M60 38h22m22 0h22m22 0h18" stroke="#111111" stroke-opacity="0.13" stroke-width="2"/>
-    <path d="M60 38c32-21 66-21 104 0" stroke="#ff4fa3" stroke-opacity="0.36" stroke-width="2"/>
-    <path d="M60 38c32 19 68 19 104 0" stroke="#ffe78d" stroke-opacity="0.72" stroke-width="2"/>
-    <rect x="166" y="23" width="38" height="34" rx="9" fill="#fffdf8" stroke="#111111" stroke-opacity="0.13"/>
-    <path d="M176 32h18m-18 8h18m-18 8h18" stroke="#111111" stroke-opacity="0.18" stroke-width="2"/>
-    <path d="M202 40h12m0 0-6-6m6 6-6 6" stroke="#ff4fa3" stroke-width="2"/>
-    <circle cx="46" cy="38" r="4" fill="#ff4fa3"/>
-    <circle cx="90" cy="38" r="4" fill="#ffe78d"/>
-    <circle cx="134" cy="38" r="4" fill="#c85b2e"/>
+<!-- Multi-site CT harmonization -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 88" role="img" aria-labelledby="title desc">
+  <title id="title">Multi-site CT harmonization</title>
+  <desc id="desc">Scans from three hospitals converge into a common biomarker table.</desc>
+  <g stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="translate(18 6) scale(1)" opacity="1">
+      <rect x="0" y="4" width="31" height="17" rx="1" fill="#ffe78d" stroke="#111111" />
+      <rect x="8" y="0" width="15" height="21" rx="1" fill="#fffdf8" stroke="#111111" />
+      <path d="M15.5 4v7M12 7.5h7" fill="none" stroke="#c85b2e" stroke-width="2.6" />
+      <rect x="13" y="15" width="5" height="6" rx="0" fill="#ff4fa3" stroke="#111111" />
+      <path d="M4 9v2m0 4v2M27 9v2m0 4v2" fill="none" stroke="#111111" stroke-width="1.8" />
+    </g>
+    <g transform="translate(76 17) scale(0.32)" opacity="1">
+      <path d="M-51 0C-51 -45 51 -45 51 0Q51 33 0 33T-51 0Z" fill="#ffe78d" stroke="#111111" stroke-width="1.8" />
+      <path d="M-43 0C-43 -35 43 -35 43 0Q43 25 0 25T-43 0Z" fill="#ff4fa3" stroke="#111111" stroke-width="1.8" />
+      <path d="M-37 -2C-36 -29 36 -29 37 -2Q37 12 20 12L0 6 -20 12Q-37 12 -37 -2Z" fill="#fffdf8" stroke="#111111" stroke-width="1.8" />
+      <path d="M-32 -5Q-22 -22 3 -15L-6 -4Q-19 7 -32 -5Z" fill="#c85b2e" stroke="#c85b2e" stroke-width="1.8" />
+      <path d="M9 -13q15 -4 20 7Q26 1 16 -4L7 -2Z" fill="#ffe78d" stroke="#c85b2e" stroke-width="1.3" />
+      <g transform="scale(1 1)" opacity="1">
+        <path d="M12 12Q19 -1 26 7Q32 16 16 20Z" fill="#ff4fa3" stroke="#111111" stroke-width="1.8" />
+        <path d="M11 19l6 -6m4 3 3 -4" fill="none" stroke="#c85b2e" stroke-width="1.3" />
+      </g>
+      <g transform="scale(-1 1)" opacity="1">
+        <path d="M12 12Q19 -1 26 7Q32 16 16 20Z" fill="#ff4fa3" stroke="#111111" stroke-width="1.8" />
+        <path d="M11 19l6 -6m4 3 3 -4" fill="none" stroke="#c85b2e" stroke-width="1.3" />
+      </g>
+      <circle cx="1" cy="1" r="3" fill="#ff4fa3" stroke="#111111" />
+      <path d="M-8 11Q-8 5 0 6Q8 5 8 11L6 17 0 25 -6 17Z" fill="#fffdf8" stroke="#111111" stroke-width="1.8" />
+      <circle cx="0" cy="13" r="3" fill="#ffe78d" stroke="#c85b2e" />
+    </g>
+    <g transform="translate(18 33) scale(1)" opacity="1">
+      <rect x="0" y="4" width="31" height="17" rx="1" fill="#ffe78d" stroke="#111111" />
+      <rect x="8" y="0" width="15" height="21" rx="1" fill="#fffdf8" stroke="#111111" />
+      <path d="M15.5 4v7M12 7.5h7" fill="none" stroke="#c85b2e" stroke-width="2.6" />
+      <rect x="13" y="15" width="5" height="6" rx="0" fill="#ff4fa3" stroke="#111111" />
+      <path d="M4 9v2m0 4v2M27 9v2m0 4v2" fill="none" stroke="#111111" stroke-width="1.8" />
+    </g>
+    <g transform="translate(76 44) scale(0.32)" opacity="1">
+      <path d="M-51 0C-51 -45 51 -45 51 0Q51 33 0 33T-51 0Z" fill="#ffe78d" stroke="#111111" stroke-width="1.8" />
+      <path d="M-43 0C-43 -35 43 -35 43 0Q43 25 0 25T-43 0Z" fill="#ff4fa3" stroke="#111111" stroke-width="1.8" />
+      <path d="M-37 -2C-36 -29 36 -29 37 -2Q37 12 20 12L0 6 -20 12Q-37 12 -37 -2Z" fill="#fffdf8" stroke="#111111" stroke-width="1.8" />
+      <path d="M-32 -5Q-22 -22 3 -15L-6 -4Q-19 7 -32 -5Z" fill="#c85b2e" stroke="#c85b2e" stroke-width="1.8" />
+      <path d="M9 -13q15 -4 20 7Q26 1 16 -4L7 -2Z" fill="#ffe78d" stroke="#c85b2e" stroke-width="1.3" />
+      <g transform="scale(1 1)" opacity="1">
+        <path d="M12 12Q19 -1 26 7Q32 16 16 20Z" fill="#ff4fa3" stroke="#111111" stroke-width="1.8" />
+        <path d="M11 19l6 -6m4 3 3 -4" fill="none" stroke="#c85b2e" stroke-width="1.3" />
+      </g>
+      <g transform="scale(-1 1)" opacity="1">
+        <path d="M12 12Q19 -1 26 7Q32 16 16 20Z" fill="#ff4fa3" stroke="#111111" stroke-width="1.8" />
+        <path d="M11 19l6 -6m4 3 3 -4" fill="none" stroke="#c85b2e" stroke-width="1.3" />
+      </g>
+      <circle cx="1" cy="1" r="3" fill="#ff4fa3" stroke="#111111" />
+      <path d="M-8 11Q-8 5 0 6Q8 5 8 11L6 17 0 25 -6 17Z" fill="#fffdf8" stroke="#111111" stroke-width="1.8" />
+      <circle cx="0" cy="13" r="3" fill="#ffe78d" stroke="#c85b2e" />
+    </g>
+    <g transform="translate(18 60) scale(1)" opacity="1">
+      <rect x="0" y="4" width="31" height="17" rx="1" fill="#ffe78d" stroke="#111111" />
+      <rect x="8" y="0" width="15" height="21" rx="1" fill="#fffdf8" stroke="#111111" />
+      <path d="M15.5 4v7M12 7.5h7" fill="none" stroke="#c85b2e" stroke-width="2.6" />
+      <rect x="13" y="15" width="5" height="6" rx="0" fill="#ff4fa3" stroke="#111111" />
+      <path d="M4 9v2m0 4v2M27 9v2m0 4v2" fill="none" stroke="#111111" stroke-width="1.8" />
+    </g>
+    <g transform="translate(76 71) scale(0.32)" opacity="1">
+      <path d="M-51 0C-51 -45 51 -45 51 0Q51 33 0 33T-51 0Z" fill="#ffe78d" stroke="#111111" stroke-width="1.8" />
+      <path d="M-43 0C-43 -35 43 -35 43 0Q43 25 0 25T-43 0Z" fill="#ff4fa3" stroke="#111111" stroke-width="1.8" />
+      <path d="M-37 -2C-36 -29 36 -29 37 -2Q37 12 20 12L0 6 -20 12Q-37 12 -37 -2Z" fill="#fffdf8" stroke="#111111" stroke-width="1.8" />
+      <path d="M-32 -5Q-22 -22 3 -15L-6 -4Q-19 7 -32 -5Z" fill="#c85b2e" stroke="#c85b2e" stroke-width="1.8" />
+      <path d="M9 -13q15 -4 20 7Q26 1 16 -4L7 -2Z" fill="#ffe78d" stroke="#c85b2e" stroke-width="1.3" />
+      <g transform="scale(1 1)" opacity="1">
+        <path d="M12 12Q19 -1 26 7Q32 16 16 20Z" fill="#ff4fa3" stroke="#111111" stroke-width="1.8" />
+        <path d="M11 19l6 -6m4 3 3 -4" fill="none" stroke="#c85b2e" stroke-width="1.3" />
+      </g>
+      <g transform="scale(-1 1)" opacity="1">
+        <path d="M12 12Q19 -1 26 7Q32 16 16 20Z" fill="#ff4fa3" stroke="#111111" stroke-width="1.8" />
+        <path d="M11 19l6 -6m4 3 3 -4" fill="none" stroke="#c85b2e" stroke-width="1.3" />
+      </g>
+      <circle cx="1" cy="1" r="3" fill="#ff4fa3" stroke="#111111" />
+      <path d="M-8 11Q-8 5 0 6Q8 5 8 11L6 17 0 25 -6 17Z" fill="#fffdf8" stroke="#111111" stroke-width="1.8" />
+      <circle cx="0" cy="13" r="3" fill="#ffe78d" stroke="#c85b2e" />
+    </g>
+    <path d="M99 17H115L130 44 115 71H99M99 44H144" fill="none" stroke="#c85b2e" stroke-width="2.2" />
+    <circle cx="130" cy="44" r="5" fill="#ff4fa3" stroke="#111111" />
+    <g transform="translate(149 17) scale(1)" opacity="1">
+      <rect x="0" y="0" width="55" height="54" rx="4" fill="#fffdf8" stroke="#111111" />
+      <path d="M0 13V4Q0 0 4 0H51Q55 0 55 4V13Z" fill="#ffe78d" stroke="#111111" stroke-width="1.8" />
+      <path d="M0 26H55M0 40H55M16 13V54M36 13V54" fill="none" stroke="#c85b2e" stroke-width="1.3" />
+      <path d="M6 7h20m-20 13h4m-4 13h4m-4 14h4M22 20h7m-7 13h7m-7 14h7M42 20h6m-6 13h6m-6 14h6" fill="none" stroke="#111111" stroke-width="1.8" />
+    </g>
+    <g transform="translate(199 66) scale(1)" opacity="1">
+      <circle cx="0" cy="0" r="10" fill="#ffe78d" stroke="#111111" />
+      <path d="M-5 0l4 4 6 -8" fill="none" stroke="#111111" stroke-width="2.6" />
+    </g>
   </g>
 </svg>
